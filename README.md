@@ -186,13 +186,15 @@ Semua request memakai header `Accept: application/json`. Project ini belum memak
 
 ## ERD
 
-![ERD](docs/diagram/ERD_RailTicket.png)
+![ERD]<img width="968" height="544" alt="erd" src="https://github.com/user-attachments/assets/2db81c73-3068-4200-b369-6f0577e20951" />
+
 
 ---
 
 ## Class Diagram
 
-![Class Diagram](docs/diagram/Class_Diagram.png)
+![Class Diagram]<img width="251" height="239" alt="Screenshot 2026-12-09 202931" src="https://github.com/user-attachments/assets/ae72fdd4-dfd6-4860-9fa6-d9544f7935da" />
+
 
 ---
 
@@ -200,5 +202,13 @@ Semua request memakai header `Accept: application/json`. Project ini belum memak
 
 | Nama             | NPM   | Kontribusi               |
 | ---------------- | ----- | ------------------------ |
-| [Nama Anggota 1] | [NPM] | [Bagian yang dikerjakan] |
-| [Nama Anggota 2] | [NPM] | [Bagian yang dikerjakan] |
+| Muchamad Rava Alvriansyah | 4525210040 | BookingService: pesan, batal, kursi
+PaymentService dan channel bayar
+Model Booking, Ticket, Payment
+API booking, payment, dan admin
+Exception, tiket PDF, class diagram |
+| Muzaki Arifin] | 4525210051 | Database, migrasi, seeder jadwal
+Model user, stasiun, kereta, jadwal
+Login, token Bearer, middleware role
+API stasiun, kereta, dan jadwal
+ERD dan class diagram mode |

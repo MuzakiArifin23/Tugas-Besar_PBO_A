@@ -1,0 +1,413 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "Rail Ticket API",
+  "dateExported": "2026-12-09T00:53:42.000Z",
+  "version": "1.2",
+  "folders": [
+    {
+      "_id": "da0a9219-df04-4bd5-904f-713a9b095b16",
+      "name": "1. Jadwal",
+      "containerId": "",
+      "created": "2026-12-09T00:53:42.000Z",
+      "sortNum": 10000
+    },
+    {
+      "_id": "06304ca6-8ddb-41d2-8d8e-8469fa3eaf1a",
+      "name": "2. Pelanggan",
+      "containerId": "",
+      "created": "2026-12-09T00:53:42.000Z",
+      "sortNum": 20000
+    },
+    {
+      "_id": "36e40dd3-f10d-49f8-b1fa-9fc8910456d9",
+      "name": "3. Pemesanan",
+      "containerId": "",
+      "created": "2026-12-09T00:53:42.000Z",
+      "sortNum": 30000
+    }
+  ],
+  "requests": [
+    {
+      "_id": "3a93afa4-6900-4fa2-982b-db663a7ffef9",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "da0a9219-df04-4bd5-904f-713a9b095b16",
+      "name": "Get All Jadwal",
+      "url": "http://127.0.0.1:8000/api/jadwal/get",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "d4996ba5-a76b-43dc-b43c-5fe1a32ff13a",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "da0a9219-df04-4bd5-904f-713a9b095b16",
+      "name": "Get Jadwal By ID",
+      "url": "http://127.0.0.1:8000/api/jadwal/get/1",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "16a28d0f-df6d-4f43-949b-293840631ff7",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "da0a9219-df04-4bd5-904f-713a9b095b16",
+      "name": "Create Jadwal",
+      "url": "http://127.0.0.1:8000/api/jadwal/create",
+      "method": "POST",
+      "sortNum": 30000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"kode_jadwal\": \"JDW-100\",\n    \"nama_kereta\": \"Taksaka\",\n    \"stasiun_asal\": \"Gambir\",\n    \"stasiun_tujuan\": \"Yogyakarta\",\n    \"tanggal\": \"2026-12-20\",\n    \"jam_berangkat\": \"08:00\",\n    \"jam_tiba\": \"15:30\",\n    \"kelas\": \"Eksekutif\",\n    \"harga\": 450000,\n    \"kursi_tersedia\": 40\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "b352bd0f-b475-40d5-9c0b-3a79016ccc17",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "da0a9219-df04-4bd5-904f-713a9b095b16",
+      "name": "Update Jadwal (id 12 = hasil Create)",
+      "url": "http://127.0.0.1:8000/api/jadwal/update/12",
+      "method": "PATCH",
+      "sortNum": 40000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"kode_jadwal\": \"JDW-100\",\n    \"nama_kereta\": \"Taksaka\",\n    \"stasiun_asal\": \"Gambir\",\n    \"stasiun_tujuan\": \"Yogyakarta\",\n    \"tanggal\": \"2026-12-20\",\n    \"jam_berangkat\": \"08:00\",\n    \"jam_tiba\": \"15:30\",\n    \"kelas\": \"Bisnis\",\n    \"harga\": 300000,\n    \"kursi_tersedia\": 40\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "404c4839-0535-4dba-910f-35b0590429fb",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "da0a9219-df04-4bd5-904f-713a9b095b16",
+      "name": "Delete Jadwal (id 12 = hasil Create)",
+      "url": "http://127.0.0.1:8000/api/jadwal/delete/12",
+      "method": "DELETE",
+      "sortNum": 50000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "05e75f86-2f10-403d-a12c-6256a7c5ebe8",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "da0a9219-df04-4bd5-904f-713a9b095b16",
+      "name": "Create Jadwal - Validasi Gagal (422)",
+      "url": "http://127.0.0.1:8000/api/jadwal/create",
+      "method": "POST",
+      "sortNum": 60000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"kode_jadwal\": \"JDW-999\",\n    \"nama_kereta\": \"X\",\n    \"stasiun_asal\": \"Gambir\",\n    \"stasiun_tujuan\": \"Gambir\",\n    \"tanggal\": \"2026-12-20\",\n    \"jam_berangkat\": \"8 pagi\",\n    \"jam_tiba\": \"15:30\",\n    \"kelas\": \"Mewah\",\n    \"harga\": 1000,\n    \"kursi_tersedia\": 10\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "802bed8e-b4af-42d0-b809-0e72dbf169ab",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "06304ca6-8ddb-41d2-8d8e-8469fa3eaf1a",
+      "name": "Get All Pelanggan",
+      "url": "http://127.0.0.1:8000/api/pelanggan/get",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "d209ee05-2b68-48d9-b855-6da6b0d49090",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "06304ca6-8ddb-41d2-8d8e-8469fa3eaf1a",
+      "name": "Get Pelanggan By ID",
+      "url": "http://127.0.0.1:8000/api/pelanggan/get/1",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "d12197c9-2f68-4ab6-9501-591e5d0e663c",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "06304ca6-8ddb-41d2-8d8e-8469fa3eaf1a",
+      "name": "Create Pelanggan",
+      "url": "http://127.0.0.1:8000/api/pelanggan/create",
+      "method": "POST",
+      "sortNum": 30000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"kode_pelanggan\": \"PLG-0100\",\n    \"nama_pelanggan\": \"Joni\",\n    \"no_hp\": \"081234567890\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "76271c68-cc9b-4465-af63-3d5aba99aee8",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "06304ca6-8ddb-41d2-8d8e-8469fa3eaf1a",
+      "name": "Update Pelanggan (id 12 = hasil Create)",
+      "url": "http://127.0.0.1:8000/api/pelanggan/update/12",
+      "method": "PATCH",
+      "sortNum": 40000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"kode_pelanggan\": \"PLG-0100\",\n    \"nama_pelanggan\": \"Joni Pratama\",\n    \"no_hp\": \"081234567890\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "e963b8dd-5bc7-47c0-b9c8-6d108ecacb68",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "06304ca6-8ddb-41d2-8d8e-8469fa3eaf1a",
+      "name": "Delete Pelanggan (id 12 = hasil Create)",
+      "url": "http://127.0.0.1:8000/api/pelanggan/delete/12",
+      "method": "DELETE",
+      "sortNum": 50000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "e40f5052-d81a-408e-aa43-c0fa5c080eb9",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "36e40dd3-f10d-49f8-b1fa-9fc8910456d9",
+      "name": "Create Pemesanan (kursi berkurang)",
+      "url": "http://127.0.0.1:8000/api/pemesanan/create",
+      "method": "POST",
+      "sortNum": 10000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"id_pelanggan\": 1,\n    \"id_jadwal\": 1,\n    \"jumlah\": 2,\n    \"tanggal_pesan\": \"2026-12-10\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "a647dcf0-fae9-46eb-8215-bec8465dbacc",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "36e40dd3-f10d-49f8-b1fa-9fc8910456d9",
+      "name": "Get All Pemesanan",
+      "url": "http://127.0.0.1:8000/api/pemesanan/get",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "6bff2b0d-08b8-41e4-9350-15bab3367cab",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "36e40dd3-f10d-49f8-b1fa-9fc8910456d9",
+      "name": "Get Pemesanan By ID",
+      "url": "http://127.0.0.1:8000/api/pemesanan/get/1",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "276aecfd-5487-402e-a5e0-5ffc1937ad73",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "36e40dd3-f10d-49f8-b1fa-9fc8910456d9",
+      "name": "Cek Kursi Jadwal 1",
+      "url": "http://127.0.0.1:8000/api/jadwal/get/1",
+      "method": "GET",
+      "sortNum": 40000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "60123c51-7173-4b97-9996-a3b98a96ae14",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "36e40dd3-f10d-49f8-b1fa-9fc8910456d9",
+      "name": "Update Pemesanan - Batalkan (kursi kembali)",
+      "url": "http://127.0.0.1:8000/api/pemesanan/update/1",
+      "method": "PATCH",
+      "sortNum": 50000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"status\": \"dibatalkan\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "e876f64e-ff80-4426-b4ad-4d9182e3152c",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "36e40dd3-f10d-49f8-b1fa-9fc8910456d9",
+      "name": "Delete Pemesanan",
+      "url": "http://127.0.0.1:8000/api/pemesanan/delete/1",
+      "method": "DELETE",
+      "sortNum": 60000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "cb638c8d-9b81-4a5b-9448-ead92a8a2f46",
+      "colId": "d32af1a5-b0fa-4bf2-b02c-11f5aecfb304",
+      "containerId": "36e40dd3-f10d-49f8-b1fa-9fc8910456d9",
+      "name": "Create Pemesanan - Kursi Tidak Cukup (422)",
+      "url": "http://127.0.0.1:8000/api/pemesanan/create",
+      "method": "POST",
+      "sortNum": 70000,
+      "created": "2026-12-09T00:53:42.000Z",
+      "modified": "2026-12-09T00:53:42.000Z",
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"id_pelanggan\": 1,\n    \"id_jadwal\": 1,\n    \"jumlah\": 999,\n    \"tanggal_pesan\": \"2026-12-10\"\n}",
+        "form": []
+      }
+    }
+  ]
+}
